@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile Của Mình ✨</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"/>
+  
+  <!-- AOS Animation -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="logo">MyProfile<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Trang chủ</a></li>
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#skills">Kỹ năng</a></li>
+        <li><a href="#projects">Dự án</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+        <li><button id="theme-toggle" class="theme-btn"><i class="bi bi-moon-fill"></i></button></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text" data-aos="fade-right">
+        <h1>Xin chào, mình là <span class="highlight">Hoàng Kim Long</span> 👋</h1>
+        <p class="subtitle">Sinh viên FPT Polytechnic | Web Developer | Creative Designer</p>
+        <p class="description">Mình đam mê tạo ra những trang web tương tác đẹp mắt và trải nghiệm người dùng tuyệt vời ✨</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Xem dự án</a>
+          <a href="#contact" class="btn btn-secondary">Liên hệ</a>
+        </div>
+        <div class="social-links">
+          <a href="#"><i class="bi bi-github"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+      <div class="hero-image" data-aos="fade-left">
+        <div class="image-wrapper">
+          <div class="gradient-circle"></div>
+          <img src="695977210_1294327682853184_1169858217879137749_n.jpg" alt="Profile" class="profile-img"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Giới thiệu về mình</h2>
+      <div class="about-content">
+        <div class="about-text" data-aos="fade-right">
+          <p>Mình là sinh viên năm 2 tại <strong>FPT Polytechnic</strong>, chuyên ngành thiết kế đồ họa. Mình yêu thích việc xây dựng những trang web tương tác, có hiệu ứng mượt mà và giao diện hiện đại.</p>
+          <p>Với kinh nghiệm làm việc với <strong>HTML, CSS, JavaScript</strong> và các thư viện hiện đại như <strong>GSAP, AOS, Three.js</strong>, mình luôn cố gắng tạo ra sản phẩm chất lượng nhất.</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <h3>10+</h3>
+              <p>Dự án</p>
+            </div>
+            <div class="stat-item">
+              <h3>0+</h3>
+              <p>Năm kinh nghiệm</p>
+            </div>
+            <div class="stat-item">
+              <h3>2+</h3>
+              <p>Khách hàng</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Kỹ năng của mình</h2>
+      <div class="skills-grid">
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+          <i class="bi bi-code-slash"></i>
+          <h3>HTML & CSS</h3>
+          <div class="progress-bar">
+            <div class="progress" style="--width: 95%"></div>
+          </div>
+          <span>95%</span>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
+          <i class="bi bi-filetype-js"></i>
+          <h3>JavaScript</h3>
+          <div class="progress-bar">
+            <div class="progress" style="--width: 85%"></div>
+          </div>
+          <span>85%</span>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="300">
+          <i class="bi bi-bootstrap"></i>
+          <h3>Bootstrap</h3>
+          <div class="progress-bar">
+            <div class="progress" style="--width: 90%"></div>
+          </div>
+          <span>90%</span>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="400">
+          <i class="bi bi-palette"></i>
+          <h3>UI/UX Design</h3>
+          <div class="progress-bar">
+            <div class="progress" style="--width: 80%"></div>
+          </div>
+          <span>80%</span>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="500">
+          <i class="bi bi-git"></i>
+          <h3>Git & GitHub</h3>
+          <div class="progress-bar">
+            <div class="progress" style="--width: 88%"></div>
+          </div>
+          <span>88%</span>
+        </div>
+        <div class="skill-card" data-aos="zoom-in" data-aos-delay="600">
+          <i class="bi bi-browser chrome"></i>
+          <h3>Responsive</h3>
+          <div class="progress-bar">
+            <div class="progress" style="--width: 92%"></div>
+          </div>
+          <span>92%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Dự án nổi bật</h2>
+      <div class="projects-grid">
+        <div class="project-card" data-aos="flip-left" data-aos-delay="100">
+          <div class="project-image">
+            <img src="https://picsum.photos/seed/project1/600/400" alt="Project 1"/>
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="bi bi-eye"></i></a>
+              <a href="#" class="project-link"><i class="bi bi-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Web Portfolio Cá Nhân</h3>
+            <p>Website portfolio </p>
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JS</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="project-card" data-aos="flip-left" data-aos-delay="200">
+          <div class="project-image">
+            <img src="https://picsum.photos/seed/project2/600/400" alt="Project 2"/>
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="bi bi-eye"></i></a>
+              <a href="#" class="project-link"><i class="bi bi-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>E-commerce Website</h3>
+            <p>Website thương mại điện tử </p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="project-card" data-aos="flip-left" data-aos-delay="300">
+          <div class="project-image">
+            <img src="https://picsum.photos/seed/project3/600/400" alt="Project 3"/>
+            <div class="project-overlay">
+              <a href="#" class="project-link"><i class="bi bi-eye"></i></a>
+              <a href="#" class="project-link"><i class="bi bi-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Task Management App</h3>
+            <p>Ứng dụng quản lý công việc với giao diện hiện đại</p>
+            <div class="project-tags">
+              <span>Vue.js</span>
+              <span>Firebase</span>
+              <span>Tailwind</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Liên hệ với mình</h2>
+      <div class="contact-content">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="contact-item">
+            <i class="bi bi-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>kimlong7ff@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="bi bi-telephone"></i>
+            <div>
+              <h4>Điện thoại</h4>
+              <p>+84 3** 9** 5**</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="bi bi-geo-alt"></i>
+            <div>
+              <h4>Địa chỉ</h4>
+              <p>Buôn Ma Thuột, Dak Lak, Việt Nam</p>
+            </div>
+          </div>
+        </div>
+        
+        <form class="contact-form" data-aos="fade-left">
+          <div class="form-group">
+            <input type="text" placeholder="Tên của bạn" required/>
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Email" required/>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Tin nhắn" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Gửi tin nhắn</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 MyProfile. Được tạo bởi Kim Long ❤️</p>
+      <div class="social-links footer-social">
+        <a href="#"><i class="bi bi-github"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
